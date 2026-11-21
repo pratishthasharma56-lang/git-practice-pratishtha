@@ -1,1 +1,2 @@
 Line 1 : I am learning git and GitHub.
+Line 2 : Making changes and pushing them to GitHub.
